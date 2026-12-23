@@ -5,6 +5,7 @@
 This is a lightweight REST API for image brightness analysis using ITU-R BT.709 (Rec. 709) luminance standard. Built with FastAPI and Python 3.10+.
 
 - **Repository**: https://github.com/hossain-khan/image-insights-api
+- **Live URL**: https://image-insights.gohk.uk/ (deployed on Cloudflare Workers & Containers)
 - **Documentation**: [docs/API_DOC.md](../docs/API_DOC.md)
 - **OpenAPI Spec**: [docs/swagger.json](../docs/swagger.json)
 
@@ -31,6 +32,11 @@ This is a lightweight REST API for image brightness analysis using ITU-R BT.709 
 - Maintain test coverage above 80%
 - Tests are located in `tests/` directory
 - Use pytest fixtures from `tests/conftest.py`
+- When manual or live API testing is requested, use the sample images in `tests/`:
+  - `tests/sample1-536x354-grayscale.jpg` (536×354 grayscale)
+  - `tests/sample2-536x354.jpg` (536×354 color)
+  - `tests/sample3-color-5000 × 3330.jpg` (5000×3330 large color JPEG — note: filename contains Unicode hair spaces `\u200a` around `×`, so match via glob like `tests/sample3*` or Python rather than typing plain spaces)
+- For live endpoint verification, test against `https://image-insights.gohk.uk/` (e.g. `GET /health`, `POST /v1/image/analysis`, and repeat one image to verify `cached: true`)
 
 ## Pre-PR Checklist
 
