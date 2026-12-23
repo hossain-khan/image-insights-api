@@ -88,7 +88,7 @@ Brightness scores range from 0 (black) to 100 (white).
         "name": "MIT",
         "url": "https://opensource.org/licenses/MIT",
     },
-    tags_metadata=[
+    openapi_tags=[
         {
             "name": "health",
             "description": "Health check endpoints to verify API status",
