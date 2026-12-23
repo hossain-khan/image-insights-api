@@ -6,8 +6,8 @@ This is a lightweight REST API for image brightness analysis using ITU-R BT.709 
 
 - **Repository**: https://github.com/hossain-khan/image-insights-api
 - **Live URL**: https://image-insights.gohk.uk/ (deployed on Cloudflare Workers & Containers)
-- **Documentation**: [docs/API_DOC.md](../docs/API_DOC.md)
-- **OpenAPI Spec**: [docs/swagger.json](../docs/swagger.json)
+- **Documentation**: [docs/API_DOC.md](docs/API_DOC.md)
+- **OpenAPI Spec**: [docs/swagger.json](docs/swagger.json)
 
 ## Code Quality Standards
 
@@ -194,7 +194,7 @@ python -c "import json; spec = json.load(open('docs/swagger.json')); print('API 
 
 ### Release Process
 
-> **📖 Full Documentation:** See [docs/RELEASE_PROCESS.md](../docs/RELEASE_PROCESS.md) for comprehensive release workflow, checklist, and troubleshooting guide.
+> **📖 Full Documentation:** See [docs/RELEASE_PROCESS.md](docs/RELEASE_PROCESS.md) for comprehensive release workflow, checklist, and troubleshooting guide.
 
 **Quick Release Workflow:**
 
@@ -228,7 +228,7 @@ git tag -a v1.2.0 -m "Release v1.2.0 - Add edge-based brightness analysis"
 git push origin v1.2.0
 ```
 
-**Step 6: GitHub Actions will automatically** (via [.github/workflows/release.yml](../.github/workflows/release.yml)):
+**Step 6: GitHub Actions will automatically** (via [.github/workflows/release.yml](.github/workflows/release.yml)):
 - Build multi-platform Docker images (amd64, arm64)
 - Push to GitHub Container Registry (`ghcr.io/hossain-khan/image-insights-api:1.2.0`)
 - Create a GitHub Release with auto-generated changelog
